@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="csrf-token" content="SGkMTsmgFruCI5C1Sn_eKqr2P0s1l2M4QLM08-2g1Kc"><script src="/_app/csrf.js?v=7460ac71cc"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Computer Science Club</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+<!-- Lesson 3 starter: begins at the finished Lesson 2 layout. -->
+<main class="container mx-auto px-5">
+  <!-- TODO 1: Stack this header by default; add a second column at md. -->
+  <header class="grid grid-cols-2 items-center justify-items-center">
+    <div>
+      <svg class="w-48" viewBox="0 0 120 120" role="img" aria-label="CS Club logo"><rect width="120" height="120" rx="24" fill="#6d28d9"/><text x="60" y="74" font-size="40" font-family="monospace" font-weight="700" fill="#fff" text-anchor="middle">&lt;/&gt;</text></svg>
+      <h1>Computer Science Club</h1>
+      <p>Make something. Share what you learned.</p>
+      <!-- TODO 3: Let the two buttons wrap if they run out of room. -->
+      <ul class="flex gap-6">
+        <li><a href="#activities" class="inline-block px-8 py-4 rounded-md bg-violet-700 text-white">See activities</a></li>
+        <li><a href="#join" class="inline-block px-8 py-4 rounded-md bg-violet-700 text-white">Join the club</a></li>
+      </ul>
+    </div>
+    <svg class="w-3/4" viewBox="0 0 320 220" role="img" aria-label="A laptop showing code"><rect width="320" height="220" rx="16" fill="#e0e7ff"/><rect x="60" y="40" width="200" height="120" rx="8" fill="#1e293b"/><rect x="80" y="60" width="90" height="10" rx="5" fill="#a78bfa"/><rect x="80" y="80" width="130" height="10" rx="5" fill="#38bdf8"/><rect x="80" y="100" width="70" height="10" rx="5" fill="#34d399"/><rect x="80" y="120" width="110" height="10" rx="5" fill="#f472b6"/><path d="M40 168h240l-16 20H56z" fill="#475569"/></svg>
+  </header>
+  <!-- TODO 2: Make the cards use one, two, or three columns. -->
+  <section id="activities" class="grid grid-cols-3 gap-6">
+    <article class="bg-violet-700 p-4 text-white rounded-md">
+      <h2>Build a game</h2>
+      <p>Sketch a quick game and play-test it with a partner.</p>
+    </article>
+    <article class="bg-violet-700 p-4 text-white rounded-md">
+      <h2>Make a website</h2>
+      <p>Design a page that solves a problem for someone at school.</p>
+    </article>
+    <article class="bg-violet-700 p-4 text-white rounded-md">
+      <h2>Join a coding challenge</h2>
+      <p>Team up, trace a tricky problem, and explain your approach.</p>
+    </article>
+  </section>
+  <section id="join">
+    <p>Join the club: stop by after school and bring an idea.</p>
+  </section>
+</main>
+</body>
+</html>
